@@ -1,0 +1,35 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107) - PRACTICAL FILE
+====================================================================
+Practical No. : 8
+Student       : Vaibhav Khajuria
+Roll No.      : 2610990126
+Group         : G-10 (Sem: 1st, BE CSE)
+Faculty       : Dr. Sunil Gupta (Associate Professor, CSE)
+University    : Chitkara University, Punjab
+
+AIM
+--------------------------------------------------------------------
+To learn and execute basic Linux command-line operations for file management,
+directory navigation, file viewing, and obtaining command help through the
+terminal.
+
+CONCEPTS USED
+--------------------------------------------------------------------
+  - Navigation: pwd, ls (-l, -la), cd
+  - Creating and managing files and directories: mkdir -p, touch, cp, mv, rm
+    -i, rmdir
+  - Viewing files: cat, cat -n, less, head, tail
+  - Getting help: whatis, --help, man, man -k
+  - Output redirection with > and >>
+
+FILES IN THIS FOLDER
+--------------------------------------------------------------------
+  Practical_8_commands.sh - commands used in this practical
+  Practical_8_Output.pdf - output screenshots / observations of this practical
+  Practical_8_Aim.txt - this file (aim and concepts used)
+
+HOW TO RUN
+--------------------------------------------------------------------
+Open a Linux terminal (Ubuntu) and run the commands of Practical_8_commands.sh
+one by one (bash Practical_8_commands.sh also works; commands that need a
+placeholder such as YOUR_USERNAME must be edited first).
