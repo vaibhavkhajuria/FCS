@@ -2,7 +2,7 @@ FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107) - PRACTICAL FILE
 ====================================================================
 Practical No. : 4
 Student       : Vaibhav Khajuria
-Roll No.      : 2610990058
+Roll No.      : 2610990126
 Group         : G-10 (Sem: 1st, BE CSE)
 Faculty       : Dr. Sunil Gupta (Associate Professor, CSE)
 University    : Chitkara University, Punjab
