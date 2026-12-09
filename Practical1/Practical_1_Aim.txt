@@ -1,0 +1,47 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107) - PRACTICAL FILE
+====================================================================
+Practical No. : 1
+Student       : Vaibhav Khajuria
+Roll No.      : 2610990126
+Group         : G-10 (Sem: 1st, BE CSE)
+Faculty       : Dr. Sunil Gupta (Associate Professor, CSE)
+University    : Chitkara University, Punjab
+
+AIM
+--------------------------------------------------------------------
+a) Installation: Configuration & Customisations of Linux
+b) Introduction to GCC compiler: Basics of GCC, Compilation of program,
+Execution of program
+c) Time stamping, Automating the execution using makefile
+
+CONCEPTS USED
+--------------------------------------------------------------------
+  - Linux installation on Oracle VirtualBox: virtual machine, RAM, CPU cores,
+    virtual disk, ISO image, Guest Additions
+  - GCC toolchain and its four stages: preprocessing, compilation, assembly
+    and linking; flags -E, -S, -c, -o, -Wall
+  - Installing and checking GCC (gcc --version, sudo apt install build-
+    essential)
+  - Compiling and executing a C program (gcc hello.c, ./a.out)
+  - Multi-file C program with a header file (calc.h) and the functions add(),
+    sub(), mul()
+  - Makefile: targets, dependencies and rules; make and make clean; time
+    stamping - only files changed after the last build are recompiled
+
+FILES IN THIS FOLDER
+--------------------------------------------------------------------
+  hello.c - first C program (Hello)
+  main.c - main program that calls add(), sub() and mul()
+  add.c - add() function
+  sub.c - sub() function
+  mul.c - mul() function
+  calc.h - header file with the function prototypes
+  Makefile - rules to build test.exe (make) and to clean (make clean)
+  Practical_1_commands.sh - commands used in this practical
+  Practical_1_Output.pdf - output screenshots / observations of this practical
+  Practical_1_Aim.txt - this file (aim and concepts used)
+
+HOW TO RUN
+--------------------------------------------------------------------
+Terminal: run the commands in Practical_1_commands.sh. Keep all .c, .h files
+and the Makefile in the same folder before running make.
